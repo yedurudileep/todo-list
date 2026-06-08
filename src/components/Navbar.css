@@ -1,0 +1,13 @@
+.navbar {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar button {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  font-size: 1rem;
+}

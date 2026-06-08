@@ -1,0 +1,18 @@
+.empty-state {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.empty-state svg {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  opacity: 0.7;
+}
+
+.empty-state h2 {
+  margin-bottom: 10px;
+}
+
+.empty-state p {
+  opacity: 0.7;
+}
